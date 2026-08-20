@@ -1,0 +1,133 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	min-height: 100vh;
+	font-family: Arial, sans-serif;
+	background: linear-gradient(135deg, #dff6ff, #f5e6ff);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+}
+
+.app {
+	width: min(430px, 100%);
+	text-align: center;
+}
+
+h1 { font-size: 2.2rem; margin-bottom: 6px; }
+.subtitle { color: #666; margin-bottom: 18px; }
+
+.pet-card {
+	background: white;
+	border-radius: 28px;
+	padding: 25px;
+	box-shadow: 0 15px 40px rgba(60, 50, 90, 0.18);
+}
+
+.pet-area {
+	min-height: 210px;
+	background: linear-gradient(180deg, #c9f1ff, #e9dcff);
+	border-radius: 22px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	overflow: hidden;
+}
+
+.pet {
+	font-size: 105px;
+	animation: bounce 1.8s infinite ease-in-out;
+	user-select: none;
+}
+
+@keyframes bounce {
+	0%, 100% { transform: translateY(0); }
+	50% { transform: translateY(-10px); }
+}
+
+.speech {
+	background: white;
+	padding: 8px 14px;
+	border-radius: 14px;
+	font-size: 14px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+}
+
+.stats {
+	margin-top: 20px;
+	display: grid;
+	gap: 13px;
+}
+
+.stat {
+	display: grid;
+	grid-template-columns: 115px 1fr 30px;
+	align-items: center;
+	gap: 8px;
+	font-size: 14px;
+	text-align: left;
+}
+
+.bar {
+	height: 13px;
+	background: #e7e7e7;
+	border-radius: 20px;
+	overflow: hidden;
+}
+
+.fill {
+	height: 100%;
+	width: 80%;
+	background: #75c7ff;
+	border-radius: 20px;
+	transition: width 0.3s;
+}
+
+.buttons {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px;
+	margin-top: 22px;
+}
+
+button {
+	border: 0;
+	border-radius: 14px;
+	padding: 13px;
+	font-size: 15px;
+	font-weight: bold;
+	cursor: pointer;
+	background: #f0e6ff;
+	transition: transform 0.15s, background 0.15s;
+}
+
+button:hover {
+	transform: translateY(-2px);
+	background: #e5d4ff;
+}
+
+.reset {
+	margin-top: 12px;
+	background: #eee;
+	width: 100%;
+	font-size: 13px;
+}
+
+.message {
+	margin-top: 15px;
+	color: #555;
+	font-size: 14px;
+}
+
+@media (max-width: 400px) {
+	.stat {
+		grid-template-columns: 100px 1fr 25px;
+		font-size: 12px;
+	}
+}

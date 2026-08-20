@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#f8b04e">
+	<title>Pixel Pet</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<main class="app">
+		<header class="intro">
+			<p class="eyebrow"><span class="status-dot"></span> Your tiny companion</p>
+			<h1>Pixel <span>Pet</span></h1>
+			<p class="subtitle">A little care goes a long way.</p>
+		</header>
+		<section class="pet-card" aria-label="Pixel Pet care panel">
+			<div class="pet-area">
+				<div class="sun" aria-hidden="true"></div>
+				<div class="pixel-grid" aria-hidden="true"></div>
+				<div id="pet" class="pet" role="img" aria-label="A happy cat">🐱</div>
+				<div id="speech" class="speech" aria-live="polite">Hi! Let's play! <span>♥</span></div>
+				<div class="ground-shadow" aria-hidden="true"></div>
+			</div>
+			<div class="panel-content">
+				<div class="stats" aria-label="Pet stats">
+					<div class="stat"><div class="stat-label"><span>🍖 Hunger</span><b id="hungerText">80</b></div><div class="bar"><div id="hungerBar" class="fill hunger-fill"></div></div></div>
+					<div class="stat"><div class="stat-label"><span>😊 Happiness</span><b id="happyText">80</b></div><div class="bar"><div id="happyBar" class="fill happy-fill"></div></div></div>
+					<div class="stat"><div class="stat-label"><span>⚡ Energy</span><b id="energyText">80</b></div><div class="bar"><div id="energyBar" class="fill energy-fill"></div></div></div>
+				</div>
+				<div class="buttons">
+					<button type="button" onclick="feed()"><span class="button-icon">🍎</span><span>Feed</span></button>
+					<button type="button" onclick="play()"><span class="button-icon">🎾</span><span>Play</span></button>
+					<button type="button" onclick="sleep()"><span class="button-icon">😴</span><span>Sleep</span></button>
+					<button type="button" onclick="pet()"><span class="button-icon">❤️</span><span>Pet</span></button>
+				</div>
+				<button type="button" class="reset" onclick="resetPet()">↺ <span>Reset Pet</span></button>
+			</div>
+		</section>
+		<p id="message" class="message" aria-live="polite">Your pet is waiting for you!</p>
+		<p class="hint">Keep an eye on those little bars.</p>
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>
